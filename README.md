@@ -14,15 +14,7 @@
 </p>
 
 ---
-
-Pasted text(5).txt
-Document
-can you rewrite the project readme i have decided to call it siyakhula 2.0 exodus
-Absolutely. I would position the project as Siyakhula 2.0 — EXODUS, keeping Siyakhula's original identity and agricultural-finance foundation while presenting EXODUS as its next evolution.
-
-I've used your existing README as the foundation, retained its documented Solana, ElevenLabs, Gemini AI and milestone-based funding functionality, and added a roadmap for the newer EXODUS features without claiming they are already implemented.
-
-Here is a complete replacement README you can paste into your GitHub README.md.
+# Smart Contract Address devnet(Devnet): 4k8UjX74M3hbkLugsJFypVrqMviKTQqt51Y715QLSghp
 
 🌱 Siyakhula 2.0 — EXODUS
 Grow. Finance. Thrive.
